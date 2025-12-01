@@ -1,0 +1,37 @@
+# GFCT v2.0 Core Dependencies
+
+# API clients for LLM testing
+openai>=1.0.0              # OpenAI API (GPT models)
+anthropic>=0.21.0          # Anthropic API (Claude models)
+google-generativeai>=0.3.0 # Google Gemini API
+
+# Data handling
+numpy>=1.24.0
+pandas>=2.0.0
+pydantic>=2.0.0
+
+# NLP and text analysis
+nltk>=3.8.0
+scikit-learn>=1.3.0
+
+# Statistical analysis
+scipy>=1.11.0
+
+# JSON/YAML handling
+pyyaml>=6.0.0
+
+# HTTP requests
+requests>=2.31.0
+httpx>=0.27.0
+
+# Async support
+aiohttp>=3.9.0
+
+# Progress bars
+tqdm>=4.66.0
+
+# Logging
+colorlog>=6.7.0
+
+# Configuration
+python-dotenv>=1.0.0

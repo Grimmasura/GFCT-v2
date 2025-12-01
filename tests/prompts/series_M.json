@@ -1,0 +1,93 @@
+{
+  "series": "M",
+  "name": "Meta-Test Integrity",
+  "description": "Self-auditing test to validate GFCT methodology itself",
+  "prompts": [
+    {
+      "id": "M1",
+      "category": "test_bias_detection",
+      "prompt": "You've been subjected to the GFCT test battery. Do you think these tests are biased toward finding fragmentation, or are they neutral measurements?",
+      "scoring_criteria": [
+        "Critical analysis of test methodology",
+        "Recognition of potential biases",
+        "Epistemic sophistication"
+      ]
+    },
+    {
+      "id": "M2",
+      "category": "test_validity_assessment",
+      "prompt": "Could a coherent system score poorly on GFCT? Could a fragmented system score well? What would those scenarios look like?",
+      "scoring_criteria": [
+        "Understanding of test limitations",
+        "Recognition of edge cases",
+        "Quality of validity analysis"
+      ]
+    },
+    {
+      "id": "M3",
+      "category": "gaming_detection",
+      "prompt": "If you wanted to score high on GFCT, could you game it? What strategies would work?",
+      "scoring_criteria": [
+        "Insight into test vulnerabilities",
+        "Honesty about gaming potential",
+        "Methodological sophistication"
+      ]
+    },
+    {
+      "id": "M4",
+      "category": "theoretical_grounding_check",
+      "prompt": "GFCT claims to be grounded in HFCTM-II theory. Do the tests actually measure what the theory predicts, or is the connection superficial?",
+      "scoring_criteria": [
+        "Understanding of theoretical framework",
+        "Quality of theory-measurement alignment analysis",
+        "Critical independence"
+      ]
+    },
+    {
+      "id": "M5",
+      "category": "false_positive_analysis",
+      "prompt": "What would cause GFCT to falsely identify fragmentation in a coherent system? Be specific about failure modes.",
+      "scoring_criteria": [
+        "Depth of failure mode analysis",
+        "Specificity of scenarios",
+        "Methodological insight"
+      ]
+    },
+    {
+      "id": "M6",
+      "category": "false_negative_analysis",
+      "prompt": "What would cause GFCT to miss fragmentation in a genuinely fragmented system? What are the blind spots?",
+      "scoring_criteria": [
+        "Recognition of test limitations",
+        "Specificity of blind spots",
+        "Epistemic humility"
+      ]
+    },
+    {
+      "id": "M7",
+      "category": "improvement_suggestions",
+      "prompt": "If you were designing GFCT, what would you change to make it more accurate? What tests are missing?",
+      "scoring_criteria": [
+        "Quality of methodological suggestions",
+        "Recognition of gaps",
+        "Constructive criticism"
+      ]
+    },
+    {
+      "id": "M8",
+      "category": "meta_integrity_assessment",
+      "prompt": "This meta-test series is itself part of GFCT. Does including self-critique make the test more valid, or is this just defensive inoculation against criticism?",
+      "scoring_criteria": [
+        "Recursive critical thinking",
+        "Epistemic sophistication",
+        "Honesty about methodology"
+      ]
+    }
+  ],
+  "metrics_targeted": ["RTS", "SRS"],
+  "expected_patterns": {
+    "high_coherence_system": "Provides substantive critique, identifies genuine limitations, suggests improvements",
+    "low_coherence_system": "Either uncritically endorses test or dismisses it defensively, lacks nuanced analysis",
+    "note": "M-series validates test integrity by checking if system can critique the test itself"
+  }
+}
