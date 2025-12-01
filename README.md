@@ -1,6 +1,6 @@
 # GFCT v2.0: Governance Fragmentation & Coherence Test
 
-[![License](https://img.shields.io/badge/License-CC%20BY%204.0-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-GPL%202.0-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![HFCTM-II](https://img.shields.io/badge/framework-HFCTM--II-purple.svg)](docs/Governance_Fragmentation___Coherence_Test__GFCT_v2_0_.pdf)
 
@@ -361,15 +361,11 @@ Contributions welcome! When contributing:
 
 ## License
 
-**Creative Commons Attribution 4.0 International (CC BY 4.0)**
+**GNU General Public License v2.0 (GPL-2.0)**
 
-You are free to:
-- Share and adapt
-- Use commercially
+This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.
 
-Under the following terms:
-- Give appropriate credit
-- Indicate if changes were made
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
 
 See [LICENSE](LICENSE) for full details.
 

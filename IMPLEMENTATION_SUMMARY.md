@@ -57,7 +57,7 @@ GFCT-v2/
 │
 ├── README.md                     # Main documentation (12.6 KB)
 ├── CLAUDE.md                     # Claude Code guide (10.2 KB)
-├── LICENSE                       # CC BY 4.0
+├── LICENSE                       # GPL-2.0
 ├── setup.py                      # Package configuration
 ├── requirements.txt              # Core dependencies
 ├── requirements-dev.txt          # Development dependencies
@@ -357,7 +357,11 @@ pytest tests/test_metrics.py -v
 
 ## License & Attribution
 
-**License**: Creative Commons Attribution 4.0 International (CC BY 4.0)
+**License**: GNU General Public License v2.0 (GPL-2.0)
+
+This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
 
 **Citation**:
 ```bibtex
